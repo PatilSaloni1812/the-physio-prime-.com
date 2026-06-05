@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Physio Prime</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:hsl(240, 4%, 95%);
+    color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+    background:#0077cc;
+    color:rgb(186, 151, 54);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+    background:url("images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    color:rgb(229, 11, 11);
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#0077cc;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    margin:10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+section{
+    padding:70px 20px;
+    text-align:center;
+}
+
+section h2{
+    color:#0077cc;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* DOCTOR */
+
+.doctor{
+    max-width:400px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.doctor img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* FORMS */
+
+.form-box{
+    max-width:450px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-box input,
+.form-box select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.form-box button{
+    width:100%;
+    background:#0077cc;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+}
+
+/* CONTACT */
+
+.contact{
+    background:#0077cc;
+    color:white;
+}
+
+/* FOOTER */
+
+footer{
+    background:#005fa3;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        THE PHYSIO PRIME
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <h1>
+        The Physio Prime
+    </h1>
+
+    <p>
+        Professional Home & Clinic Physiotherapy Services
+    </p>
+
+    <button class="btn">
+        Book Home Visit
+    </button>
+
+    <button class="btn">
+        Book Clinic Appointment
+    </button>
+
+</header>
+
+<!-- ABOUT -->
+
+<section>
+
+    <h2>About Us</h2>
+
+    <p>
+        Welcome to The Physio Prime.
+        We provide professional physiotherapy
+        services at home and in our clinic.
+        Our mission is to help patients recover
+        from injuries, surgeries and pain through
+        personalized treatment plans.
+    </p>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section>
+
+    <h2>Why Choose Us</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            Qualified Physiotherapists
+        </div>
+
+        <div class="card">
+            Home Visit Available
+        </div>
+
+        <div class="card">
+            Personalized Treatment Plans
+        </div>
+
+        <div class="card">
+            Flexible Timings
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section>
+
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Home Physiotherapy</h3>
+
+            <br>
+
+            <p>Post-Surgery Rehabilitation</p>
+            <p>Stroke Rehabilitation</p>
+            <p>Back & Neck Pain Treatment</p>
+            <p>Joint Pain Management</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Clinic Physiotherapy</h3>
+
+            <br>
+
+            <p>Sports Injury Rehabilitation</p>
+            <p>Electrotherapy</p>
+            <p>Manual Therapy</p>
+            <p>Exercise Therapy</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHYSIOTHERAPIST -->
+
+<section>
+
+    <h2>Physiotherapist</h2>
+
+    <div class="doctor">
+
+        <img src="images/doctor.jpg" alt="Doctor">
+
+        <h3>
+            Dr. Karansingh
+        </h3>
+
+        <br>
+
+        <p>
+            Qualification: BPT
+        </p>
+
+        <p>
+            Experience: 5+ Years
+        </p>
+
+        <p>
+            Expertise:
+            Orthopedic Physiotherapy,
+            Sports Rehabilitation,
+            Pain Management
+        </p>
+
+    </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section>
+
+    <h2>Patient Testimonials</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            ★★★★★
+
+            <br><br>
+
+            Excellent home physiotherapy service.
+
+        </div>
+
+        <div class="card">
+
+            ★★★★★
+
+            <br><br>
+
+            Professional treatment and care.
+
+        </div>
+
+        <div class="card">
+
+            ★★★★★
+
+            <br><br>
+
+            Highly recommended.
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>
+        Phone: +91 XXXXX XXXXX
+    </p>
+
+    <br>
+
+    <p>
+        Email: info@thephysioprime.com
+    </p>
+
+    <br>
+
+    <p>
+        Monday - Saturday
+        | 9:00 AM - 8:00 PM
+    </p>
+
+</section>
+
+<!-- HOME APPOINTMENT -->
+
+<section>
+
+    <h2>Book Home Visit</h2>
+
+    <div class="form-box">
+
+        <input type="text"
+        placeholder="Patient Name">
+
+        <input type="tel"
+        placeholder="Mobile Number">
+
+        <input type="number"
+        placeholder="Age">
+
+        <input type="text"
+        placeholder="Address">
+
+        <input type="date">
+
+        <select>
+
+            <option>
+                Select Time Slot
+            </option>
+
+            <option>
+                9:00 AM
+            </option>
+
+            <option>
+                1:00 PM
+            </option>
+
+            <option>
+                6:00 PM
+            </option>
+
+        </select>
+
+        <button>
+            Book Home Visit
+        </button>
+
+    </div>
+
+</section>
+
+<!-- CLINIC APPOINTMENT -->
+
+<section>
+
+    <h2>Book Clinic Appointment</h2>
+
+    <div class="form-box">
+
+        <input type="text"
+        placeholder="Patient Name">
+
+        <input type="tel"
+        placeholder="Mobile Number">
+
+        <input type="number"
+        placeholder="Age">
+
+        <input type="date">
+
+        <select>
+
+            <option>
+                Select Time Slot
+            </option>
+
+            <option>
+                10:00 AM
+            </option>
+
+            <option>
+                3:00 PM
+            </option>
+
+            <option>
+                7:00 PM
+            </option>
+
+        </select>
+
+        <button>
+            Book Clinic Appointment
+        </button>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 The Physio Prime
+
+    <br><br>
+
+    Professional Home & Clinic Physiotherapy Services
+
+</footer>
+
+</body>
+</html>
